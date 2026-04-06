@@ -182,7 +182,7 @@ microsoft-kiota-authentication-azure==1.9.3
     # via msgraph-core
 microsoft-kiota-http==1.9.3
     # via msgraph-core
-microsoft-kiota-serialization-form==1.9.3
+microsoft-kiota-serialization-form==1.9.10
     # via msgraph-sdk
 microsoft-kiota-serialization-json==1.9.3
     # via msgraph-sdk
